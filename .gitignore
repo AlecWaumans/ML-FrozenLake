@@ -1,0 +1,73 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Environnements / dépendances ---
+.venv/
+env/
+venv/
+pip-wheel-metadata/
+.conda/
+.poetry/
+poetry.lock
+
+# --- Python cache/bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Logs & runtime ---
+*.log
+logs/
+*.pid
+
+# --- Tests & couverture ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# --- Outils d'analyse ---
+.mypy_cache/
+.pytype/
+.pyre/
+ruff_cache/
+
+# --- Build / distribution ---
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- IDE / éditeurs ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Variables d'env / secrets ---
+.env
+.env.*
+*.env
+*.secret
+*.secrets
+*.key
+
+# --- Fichiers temporaires divers ---
+*.tmp
+*.temp
+*.bak
+
+# --- PyInstaller / bundlers ---
+*.spec
+
+# --- Mac Python framework helpers ---
+.python-version
+
